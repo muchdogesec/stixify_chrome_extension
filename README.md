@@ -92,10 +92,6 @@ stixify_chrome_extension/
 └── dist/                     # Built extension (generated)
 ```
 
-## Support
-
-[Minimal support provided via the dogesec community](https://community.dogesec.com/).
-
 ## License
 
 [Apache 2.0](/LICENSE).
